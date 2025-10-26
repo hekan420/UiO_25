@@ -1,0 +1,9 @@
+# No extentionless files
+*
+!*/
+!*.*
+# nfs files 
+*.nfs*
+
+# .core
+*.core
